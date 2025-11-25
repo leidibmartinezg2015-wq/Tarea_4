@@ -1,0 +1,1 @@
+db.listingsAndReviews.aggregate([{ $match: { bedrooms: 2 } },{$group: {_id: null,avg_price: { $avg: "$price" }} }]);

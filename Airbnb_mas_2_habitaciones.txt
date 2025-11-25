@@ -1,0 +1,1 @@
+db.listingsAndReviews.aggregate([{ $match: { bedrooms: { $gt: 2 } } },{ $count: "total_con_mas_de_2_bedrooms" }]);

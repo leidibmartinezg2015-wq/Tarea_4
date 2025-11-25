@@ -1,0 +1,1 @@
+db.listingsAndReviews.find({first_review: {$gt: ISODate("2015-06-01T00:00:00Z")}});

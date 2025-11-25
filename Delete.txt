@@ -1,0 +1,1 @@
+db.listingsAndReviews.deleteOne({ _id: "10006547"});

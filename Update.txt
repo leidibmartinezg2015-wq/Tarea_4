@@ -1,0 +1,1 @@
+db.listingsAndReviews.updateOne({ _id: "10006547" },{$set: {summary: "Fantástico departamento dúplex de tres recámaras en la histórica zona de Ribeira, en Oporto, totalmente rehabilitado sin perder su carácter original."}});

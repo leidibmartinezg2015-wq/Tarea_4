@@ -1,0 +1,1 @@
+db.listingsAndReviews.aggregate([{ $match: { amenities: "Smoke detector" } },{ $count: "total_con_smoke_detector" }]);
